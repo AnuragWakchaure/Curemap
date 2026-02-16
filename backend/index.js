@@ -41,6 +41,9 @@ app.use(passport.initialize());
 app.use(passport.session());
 authGoogle(passport);
 
+
+
+
 app.use('/api/users', usersRouter); // frontend will call /api/users/me
 // serve uploaded files
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
